@@ -1,0 +1,14 @@
+flutter_native_splash:
+  # No logo image here — the old PNG has been removed app-wide; this is a
+  # plain color splash while the Flutter engine boots, before `SplashScreen`
+  # (the in-app loader) ever shows.
+  color: "#FFFFFF"
+  color_dark: "#FFFFFF"
+
+  android_12:
+    icon_background_color: "#FFFFFF"
+    icon_background_color_dark: "#FFFFFF"
+
+  android: true
+  ios: true
+  web: false

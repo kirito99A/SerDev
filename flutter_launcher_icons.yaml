@@ -1,0 +1,21 @@
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/app_logo_launcher.png"
+  min_sdk_android: 21
+  # iOS doesn't support transparent app icons — flattens/strips alpha onto
+  # a solid background so it isn't rejected/rendered oddly.
+  remove_alpha_ios: true
+  # `app_logo.svg`'s own first path was an opaque near-white rectangle
+  # covering the whole canvas — not part of the actual logo mark, just an
+  # erroneous background fill. Removed it from the SVG and re-rasterized
+  # to `app_logo_launcher.png`, which is now genuinely transparent outside
+  # the hexagon/bracket shapes (verified pixel-by-pixel, including the
+  # inner "notch" between the hexagon and the code bracket). The adaptive
+  # foreground below is that same transparent PNG, composited over a
+  # plain white background layer — this is what actually fixes the solid
+  # white box around the icon on the home screen; previously the
+  # foreground itself was opaque, which made the background color config
+  # a no-op.
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/icon/app_logo_launcher.png"
